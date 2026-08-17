@@ -1,0 +1,93 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+    margin:0;
+    color:#222;
+}
+
+/* Skip link */
+.skip{
+    position:absolute;
+    left:-9999px;
+}
+
+.skip:focus{
+    left:15px;
+    top:15px;
+    background:#fff;
+    padding:10px;
+    border:1px solid #000;
+}
+
+/* Header */
+.top-header{
+    background:#444;
+    color:white;
+    padding:25px;
+}
+
+.top-header h1{
+    margin:0 0 10px;
+}
+
+/* Nav */
+.menu{
+    list-style:none;
+    padding:0;
+}
+
+.menu li{
+    display:inline-block;
+    margin-right:20px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+}
+
+.menu a:hover{
+    text-decoration:underline;
+}
+
+/* Main */
+main{
+    max-width:800px;
+    margin:30px auto;
+    padding:20px;
+    background:white;
+}
+
+/* Sections */
+h2{
+    font-size:32px;
+}
+
+h3{
+    margin-top:20px;
+}
+
+.intro{
+    font-size:18px;
+}
+
+/* Lists */
+ul, ol{
+    margin-left:20px;
+}
+
+/* Tip box */
+.tip-box{
+    background:#ffe8a3;
+    padding:15px;
+    margin:20px 0;
+    border-left:5px solid #e0b000;
+}
+
+/* Footer */
+.page-footer{
+    text-align:center;
+    padding:20px;
+    background:#444;
+    color:white;
+}

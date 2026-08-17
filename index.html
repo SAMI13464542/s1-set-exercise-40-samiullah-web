@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nomad Shots - Travel Prints</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<a href="#main-area" class="skip-btn">Skip to content</a>
+
+<div class="page-wrap">
+
+<header class="top-bar">
+    <h1>Nomad Shots</h1>
+
+    <img src="TheDivider.png" alt="" class="line" role="presentation">
+
+    <nav aria-label="Primary navigation">
+        <ul>
+            <li><a href="#" aria-current="page">Home</a></li>
+            <li><a href="#">Journal</a></li>
+            <li><a href="#">Profile</a></li>
+        </ul>
+    </nav>
+
+    <a href="#" class="cart" aria-label="Basket currently empty">
+        <span class="visually-hidden">View basket</span>
+        🛒
+    </a>
+</header>
+
+<main id="main-area">
+
+<h2>Photo Collection</h2>
+
+<div class="grid">
+
+    <article class="card">
+        <figure>
+            <img src="OceanPhoto.jpg" alt="Rocky coastline with icy ocean view">
+            <figcaption>Cold but peaceful coastline captured during a family trip.</figcaption>
+        </figure>
+        <button onclick="addItem('coast')">Add</button>
+    </article>
+
+    <article class="card">
+        <figure>
+            <img src="BridgePhoto.jpg" alt="View of Golden Gate Bridge from below">
+            <figcaption>Famous bridge shot from a unique angle.</figcaption>
+        </figure>
+        <button onclick="addItem('bridge')">Add</button>
+    </article>
+
+    <article class="card">
+        <figure>
+            <img src="ValleyPhoto.jpg" alt="Wide valley between mountains">
+            <figcaption>A valley shaped by ancient glaciers.</figcaption>
+        </figure>
+        <button onclick="addItem('valley')">Add</button>
+    </article>
+
+    <article class="card">
+        <figure>
+            <img src="WaterfallPhoto.jpg" alt="Waterfall surrounded by rocks">
+            <figcaption>Relaxing waterfall scene with natural mist.</figcaption>
+        </figure>
+        <button onclick="addItem('waterfall')">Add</button>
+    </article>
+
+</div>
+
+</main>
+
+<footer class="bottom">
+    <p>&copy; 2024 Nomad Shots</p>
+</footer>
+
+</div>
+
+<script>
+let count = 0;
+
+function addItem(name){
+    count++;
+    document.querySelector('.cart')
+    .setAttribute('aria-label', `Basket has ${count} items`);
+}
+</script>
+
+</body>
+</html>
